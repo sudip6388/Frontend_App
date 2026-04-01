@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Sangita Rehab Center"
+version = "1.0.0"
+id = "artifacts/sangita-rehab"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25750
+
+[services.development]
+run = "pnpm --filter @workspace/sangita-rehab run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sangita-rehab", "run", "build" ]
+publicDir = "artifacts/sangita-rehab/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25750"
+BASE_PATH = "/"

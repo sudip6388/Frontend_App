@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "BstHZCruZ1vnIgCV3ELNK"
+uri = "file://artifacts/sangita-rehab/public/images/hero.png"
+type = "image"
+title = "Child playing in therapy room"
+
+[[generated]]
+id = "JWDGEWptU301yAAW-YH1F"
+uri = "file://artifacts/sangita-rehab/public/images/occupational-therapy.png"
+type = "image"
+title = "Occupational therapy tools"
+
+[[generated]]
+id = "UU4s4Fp0iS-46CiaNdtYy"
+uri = "file://artifacts/sangita-rehab/public/images/speech-therapy.png"
+type = "image"
+title = "Speech therapy cards and toys"
+
+[[generated]]
+id = "p13ZRNaSqp8JVWUb3qnWx"
+uri = "file://artifacts/sangita-rehab/public/images/sensory-integration.png"
+type = "image"
+title = "Sensory integration swing"
+
+[[generated]]
+id = "NA6IzPKxh43qKFaGRJu90"
+uri = "file://artifacts/sangita-rehab/public/images/team.png"
+type = "image"
+title = "Friendly team of pediatric therapists"
+
+[[generated]]
+id = "IKO_xU0ZvZFur-VW-6Fe2"
+uri = "file://artifacts/sangita-rehab/public/images/dance-therapy.png"
+type = "image"
+title = "Dance and movement therapy"
+
+[[generated]]
+id = "76k_2ccVmJzt5Bo9Wrb__"
+uri = "file://artifacts/sangita-rehab/public/images/play-therapy.png"
+type = "image"
+title = "Play and social skills therapy"
